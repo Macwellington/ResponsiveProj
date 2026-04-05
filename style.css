@@ -1,0 +1,262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Quicksand", sans-serif;
+    background-color: #070707;
+    color: #f5f5f5;
+    line-height: 1.6;
+  }
+  
+  img {
+    max-width: 100%;
+    display: block;
+  }
+  
+  .site-header {
+    background: linear-gradient(to right, #7a0000, #a40000);
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  }
+  
+  .header-inner {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .site-header h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    border: 2px solid #ff2d2d;
+    background-color: #101010;
+    padding: 10px 18px;
+    border-radius: 25px;
+    transition: 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    background-color: #ff2d2d;
+    color: #111111;
+  }
+  
+  .hero {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .hero-text {
+    flex: 1 1 420px;
+  }
+  
+  .hero-text h2 {
+    font-size: 2rem;
+    color: #ff5757;
+    margin-bottom: 15px;
+  }
+  
+  .hero-text p {
+    font-size: 1.05rem;
+    margin-bottom: 20px;
+  }
+  
+  .hero-image {
+    flex: 1 1 360px;
+  }
+  
+  .hero-image img {
+    border-radius: 18px;
+    border: 3px solid #b30000;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+  }
+  
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #b30000;
+    color: #ffffff;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: #ff2d2d;
+    color: #111111;
+  }
+  
+  .page-banner {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto 10px;
+    text-align: center;
+  }
+  
+  .page-banner h2 {
+    font-size: 2rem;
+    color: #ff5757;
+    margin-bottom: 10px;
+  }
+  
+  .cards-section {
+    width: 90%;
+    max-width: 1250px;
+    margin: 25px auto 40px;
+  }
+  
+  .card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+  }
+  
+  .card {
+    background-color: #101010;
+    border: 2px solid #b30000;
+    border-radius: 18px;
+    padding: 24px;
+    flex: 1 1 260px;
+    max-width: 320px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+  }
+  
+  .card h3 {
+    color: #ff6161;
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+  }
+  
+  .card p {
+    margin-bottom: 12px;
+  }
+  
+  .card-link {
+    color: #ff7a7a;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  
+  .card-link:hover {
+    text-decoration: underline;
+  }
+  
+  .full-width-box {
+    width: 90%;
+    max-width: 1150px;
+    margin: 10px auto 50px;
+    background-color: #101010;
+    border: 2px solid #b30000;
+    border-radius: 18px;
+    padding: 28px;
+    text-align: center;
+  }
+  
+  .full-width-box h3 {
+    color: #ff6161;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+  }
+  
+  .site-footer {
+    background-color: #111111;
+    border-top: 2px solid #7a0000;
+    text-align: center;
+    padding: 22px 15px;
+  }
+  
+  .footer-links {
+    margin-top: 8px;
+  }
+  
+  .footer-links a {
+    color: #ff7a7a;
+    text-decoration: none;
+  }
+  
+  .footer-links a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-links span {
+    margin: 0 8px;
+    color: #cccccc;
+  }
+  
+  @media screen and (max-width: 900px) {
+    .site-header h1 {
+      font-size: 1.9rem;
+    }
+  
+    .hero-text h2,
+    .page-banner h2 {
+      font-size: 1.7rem;
+    }
+  
+    .card {
+      flex: 1 1 45%;
+      max-width: 100%;
+    }
+  }
+  
+  @media screen and (max-width: 600px) {
+    .site-header {
+      padding: 15px;
+    }
+  
+    .site-header h1 {
+      font-size: 1.6rem;
+    }
+  
+    .nav-links {
+      flex-direction: column;
+      gap: 12px;
+    }
+  
+    .hero {
+      margin-top: 30px;
+    }
+  
+    .hero-text h2,
+    .page-banner h2 {
+      font-size: 1.45rem;
+    }
+  
+    .hero-text p,
+    .card p,
+    .full-width-box p {
+      font-size: 0.95rem;
+    }
+  
+    .card {
+      flex: 1 1 100%;
+    }
+  }
